@@ -1,0 +1,19 @@
+# Example configuration for hmtpd
+
+[server]
+listen = "0.0.0.0:443"
+tls_cert = "/etc/hmtpd/cert.pem"
+tls_key = "/etc/hmtpd/key.pem"
+
+[storage]
+data_dir = "/var/lib/hmtpd"
+maildir_root = "/var/mail/hmtpd"
+
+[dns]
+resolver = "127.0.0.1"
+
+[[domains]]
+name = "example.com"
+enabled = true
+target_host = "mail.example.com"
+key_selector = "hmtp2026"
