@@ -4,7 +4,7 @@ An autonomous **HMTP (HTTP Mail Transfer Protocol)** daemon implementing `draft-
 
 ## Status
 
-Currently in **Milestone J0** (project scaffolding, configuration loader, and CI).
+Under development.
 
 ## Quick Start
 
